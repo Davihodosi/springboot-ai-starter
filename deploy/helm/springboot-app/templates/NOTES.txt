@@ -1,0 +1,4 @@
+1. Ensure the database Secret named {{ .Values.secretName }} exists in the release namespace.
+2. Verify the pods become Ready:
+   kubectl get pods -l app.kubernetes.io/instance={{ .Release.Name }}
+3. This chart does not provision PostgreSQL. Use a managed database or a separately operated database service.
